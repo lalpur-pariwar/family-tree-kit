@@ -7,11 +7,14 @@ Apne parivar ki online vanshavali (family tree) site banane ka taiyar kit. **Bil
 - Hindi/English dono bhashayein
 - Rishta apne aap batana (चाचा, ममेरा भाई…)
 - Janamdin panel, photo, print/PDF
+- Kisi bhi card se bachha, bhai-bahan, ya **upar ki taraf पिता/माता** jodna (purane buzurg baad me pata chalein to bhi)
 - WhatsApp share
 - India ka naksha, jismein dikhe ki kaun kis zile me rehta hai
 - Do login: Master aur Family
 - Approval: Family login ke badlaav Master ki manzoori ke baad hi lagte hain
 - Admin ka naam/number aur family ka naam Master site se hi badal sakta hai
+
+**Live demo:** https://lalpur-pariwar.github.io/family-tree-demo/ (isi kit se clean install kiya hua)
 
 Setup me ~20 minute lagte hain. Computer chahiye, phone se setup mushkil hai.
 
@@ -68,15 +71,16 @@ Phir ye do settings karein:
 ## Step 4 — Site banayein (GitHub Pages)
 
 1. https://github.com par free account banayein. Username jaise `sharma-parivar` rakhein.
-2. **New repository** banayein, naam bilkul `sharma-parivar.github.io` (yaani `username.github.io`) rakhein, aur **Public** chunein.
-3. `config.js` kholkar apni 6 settings bharein. Ye `setup.sql` STEP 1 se milti-julti honi chahiye.
-4. Repository me **Add file → Upload files** karke `index.html`, `config.js` aur `og.png` upload karein, phir **Commit**.
+2. Is kit ke page (https://github.com/lalpur-pariwar/family-tree-kit) par hare **Use this template → Create a new repository** dabayein. Owner me apna account, naam bilkul `sharma-parivar.github.io` (yaani `username.github.io`) rakhein, aur **Public** chunein. Saari files apne aap copy ho jayengi.
+   - Template na chale to: khud **New repository** banayein aur **Add file → Upload files** se `index.html`, `config.js`, `og.png` upload karein.
+3. Apni repository me `config.js` kholein → ✏️ (Edit) → apni 6 settings bharein → **Commit changes**. Ye `setup.sql` STEP 1 se milti-julti honi chahiye.
+4. (`setup.sql`, `README.md`, `make-og.ps1` site par rehne se koi nuksaan nahi; chahein to hata dein.)
 5. **Settings → Pages →** Branch `main` / `(root)` chunein aur **Save** karein. 1–2 minute me site `https://sharma-parivar.github.io` par khul jayegi.
 
 ## Step 5 — Shuru karein
 
 1. Site kholein → upar **👑 मास्टर लॉगिन** → `mukhiya` + password.
-2. **➕ नया नाम जोड़ें** se sabse bade buzurg ko jodein (khaali site par ye form apne aap khul jaata hai). Phir har card ke "➕ बच्चा जोड़ें" se aage badhein.
+2. **➕ नया नाम जोड़ें** se sabse bade buzurg ko jodein (khaali site par ye form apne aap khul jaata hai). Phir har card ke "➕ बच्चा जोड़ें" se aage badhein. Sabse upar wale ke bhi buzurg pata chalein to unke card par **⬆️ पिता/माता जोड़ें** dabayein: लिंग पुरुष = पिता, महिला = माता.
 3. Upar **✎ परिवार का नाम बदलें** aur **✎ एडमिन बदलें** se naam/number theek karein.
 4. Rishtedaaron ko site ka link aur **Family login** (`parivar` + password) bhej dein.
 
